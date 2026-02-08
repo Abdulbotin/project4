@@ -115,7 +115,7 @@
     margin-top: 10px;
 }
 .c{
-    font-size: 25px;
+    font-size: 35px;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     margin-top: 20px;
 }
@@ -136,7 +136,38 @@
     gap: 10px;
     margin-top: 30px;
 }
+.qq{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+.ww{
+    font-size: 25px;
+    font-weight: 900;
+}
+.ee{
+    margin-top: 20px;
+}
+.rr{
+    display: flex;
+    width: 60%;
+    justify-content: space-between;
+    margin: auto;
+    margin-top: 100px;
+}
 @media (max-width: 768px){
+    .tt{
+        width: 280px;
+        height: 400px;
+        margin-left: 50px;
+    }
+    .rr{
+        flex-direction: column;
+        width: 90%;
+        justify-content: space-between;
+        margin: auto;
+    }
     .m{
         width: 370px;
         height: 320px;
