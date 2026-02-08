@@ -101,7 +101,50 @@
 .l{
     display: none;
 }
+.z{
+    padding: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-weight: 900;
+    
+}
+.x{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+.c{
+    font-size: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top: 20px;
+}
+.v{
+    display: flex;
+    align-items: center;
+    width: 90%;
+    justify-content: space-between;
+    margin: auto;
+    margin-top: 100px;
+}
+.b{
+    margin-top: 30px;
+}
+.n{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+}
 @media (max-width: 768px){
+    .m{
+        width: 370px;
+        height: 320px;
+    }
+    .v{
+        flex-direction: column;
+        flex-direction: column-reverse;
+    }
     .f{
         margin-left: 20px;
     }
