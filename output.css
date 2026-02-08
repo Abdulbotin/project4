@@ -177,8 +177,91 @@
 .oo{
     margin-top: 20px;
 }
-
+.aa{
+    display: flex;
+}
+.ss{
+    margin-top: 0px;
+    font-size: 100px;
+    font-weight: 900;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.dd{
+    font-weight: 900;
+   
+}
+.ff{
+    font-weight: 900;
+    font-size: 25px;
+    margin-top: 80px;
+}
+.gg{
+    border: 1px solid gray;
+    padding: 10px;
+    padding-left: 50px;
+    width: 300px;
+    height: 400px;
+    padding-top: 50px;
+    
+    
+}
+.hh{
+    width: 250px;
+    color: white;
+    background-color: black;
+    padding: 10px;
+    margin-top: 70px;
+}
+.jj{
+    border: 1px solid gray;
+    padding: 10px;
+    padding-left: 50px;
+    width: 300px;
+    height: 400px;
+    padding-top: 50px;
+    background-color: black;
+    color: white; 
+}
+.kk{
+  background-color: white; 
+  width: 250px;
+  color: black; 
+  padding: 10px;
+  margin-top: 10px;
+}
+.ll{
+       border: 1px solid gray;
+    padding: 10px;
+    padding-left: 50px;
+    width: 300px;
+    height: 430px;
+    padding-top: 20px;
+    background-color: white;
+}
+.zz{
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+    margin: auto;
+    margin-top: 100px;
+}
+.xx{
+   width: 250px;
+    color: white;
+    background-color: black;
+    padding: 10px;
+    margin-top: 10px; 
+}
+.cc{
+    font-size: 90px;
+    font-weight: 900;
+}
 @media (max-width: 768px){
+    .zz{
+        flex-direction: column;
+        margin-left: 20px;
+        gap: 50px;
+    }
     .pp{
         width: 280px;
         height: 298px;
